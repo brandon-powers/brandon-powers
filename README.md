@@ -1,10 +1,8 @@
-I'm a senior software engineer focused on **data platforms, streaming, and AI infrastructure**. I work on Kafka, Flink, Iceberg, Trino, Kubernetes, AWS, and more. I'm interested in open source, data infrastructure, and distributed systems.
+Senior software engineer working on **data platforms, streaming, AI infrastructure, and distributed systems**: Kafka, Flink, Iceberg, Trino, Kubernetes, AWS.
 
-### What I work on
+At Skillsoft I was tech lead for company-wide Kafka (~200M records/day, 100+ topics, FedRAMP / SOC 2). I moved it to Strimzi on EKS, rebuilt disaster recovery to a 5-minute RPO, and led the archiver to S3 and Athena. I also helped build the 26+ TB Iceberg lakehouse (Dagster, dbt, Trino) and an engineering-metrics platform (Flink SQL, Metabase with MCP).
 
-At Skillsoft I was the tech lead for company-wide Kafka on Percipio (~200M records/day, 100+ topics, FedRAMP / GDPR / SOC 2): migrated ZooKeeper-on-EC2 clusters to Strimzi on EKS, redesigned disaster recovery and backups (5-minute RPO), and led the Kafka archiver that lands data on S3, queryable in Athena. I also helped build Percipio's 26+ TB Iceberg lakehouse (Dagster, dbt, Trino) and an engineering-metrics platform (Flink SQL into Iceberg, Metabase with MCP).
-
-Before that, at Klaviyo I worked on application security and backend systems, including SAML 2.0 SSO and MySQL. At Teikametrics I built ads and bidding data pipelines (Scala/Java, RabbitMQ, Snowflake), and at ListenFirst I built Redshift models and a Ruby platform that ingested social ad data.
+Earlier: application security and backend at Klaviyo, ads and bidding pipelines at Teikametrics (Scala, Snowflake), and Redshift and Ruby data platforms at ListenFirst.
 
 ### Open source
 
