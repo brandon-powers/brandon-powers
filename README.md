@@ -1,6 +1,6 @@
 I'm a Senior Software / Data Engineer working on **data platforms, backend & AI infrastructure**.
 
-Most recently at Skillsoft, I owned company-wide Kafka for Percipio (~200M records/day, 100+ topics; FedRAMP / GDPR / SOC 2) and led its move from ZooKeeper to Strimzi/KRaft on EKS. I architected Kafka Archiver v2 & the DR redesign behind it (~$120K/yr saved, 5-minute RPO), co-built the >26 TB Iceberg lakehouse (Dagster, dbt, Athena), led a 2-engineer team that built an internal engineering metrics platform, and helped roll out the Elasticsearch MCP & agentgateway for governed AI agent data access.
+Most recently at Skillsoft, I owned company-wide Kafka for Percipio (\~200M records/day, 100+ topics; FedRAMP / GDPR / SOC 2) and led its move from ZooKeeper to Strimzi/KRaft on EKS. I architected Kafka Archiver v2 & the DR redesign behind it (\~$120K/yr saved, 5-minute RPO), co-built the >26 TB Iceberg lakehouse (Dagster, dbt, Athena), led a 2-engineer team that built an internal engineering metrics platform, and helped roll out the Elasticsearch MCP & agentgateway for governed AI agent data access.
 
 Before that: application security at Klaviyo (SAML 2.0 SSO, MySQL), Scala/Java data pipelines at Teikametrics, and Redshift & Ruby ingestion at ListenFirst.
 
